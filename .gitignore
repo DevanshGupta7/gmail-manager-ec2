@@ -1,7 +1,392 @@
-venv
+
+# ============================================================
+# Python .gitignore
+# ============================================================
+
+
+# ------------------------------------------------------------
+# Python bytecode and compiled files
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+
+# ------------------------------------------------------------
+# Virtual environments
+# ------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+virtualenv/
+.python-version.local
+
+
+# ------------------------------------------------------------
+# Distribution and packaging
+# ------------------------------------------------------------
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+
+# ------------------------------------------------------------
+# Environment variables and secrets
+# ------------------------------------------------------------
 .env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+.envrc
+.envrc.local
+
+secrets/
+credentials/
 credentials.json
-savingotps-firebase-adminsdk-fbsvc-6175414d56.json
+client_secret.json
+client_secret_*.json
+service_account.json
+service-account.json
+serviceAccountKey.json
+firebase-adminsdk*.json
 token.json
-test.json
-__pycache__
+tokens.json
+token.pickle
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+.aws/
+.ssh/
+.netrc
+.pypirc
+
+
+# ------------------------------------------------------------
+# Python package manager artifacts
+# ------------------------------------------------------------
+pip-log.txt
+pip-delete-this-directory.txt
+.pip-cache/
+.uv-cache/
+.pdm-python
+.pdm-build/
+__pypackages__/
+
+
+# ------------------------------------------------------------
+# Testing and code coverage
+# ------------------------------------------------------------
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+coverage.xml
+nosetests.xml
+junit.xml
+test-results/
+test-reports/
+.hypothesis/
+.cache/
+*.cover
+*.py,cover
+.prof
+*.prof
+
+
+# ------------------------------------------------------------
+# Linting, formatting and static analysis
+# ------------------------------------------------------------
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.pyright/
+.pylint.d/
+
+
+# ------------------------------------------------------------
+# IDEs and editors
+# ------------------------------------------------------------
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject/
+
+# Sublime Text
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+
+# Editor history
+.history/
+
+
+# ------------------------------------------------------------
+# Jupyter Notebook and IPython
+# ------------------------------------------------------------
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+
+# ------------------------------------------------------------
+# Documentation build artifacts
+# ------------------------------------------------------------
+docs/_build/
+site/
+.readthedocs/
+
+
+# ------------------------------------------------------------
+# Logs and runtime artifacts
+# ------------------------------------------------------------
+logs/
+*.log
+*.log.*
+*.pid
+*.pid.lock
+*.sock
+*.stackdump
+*.trace
+*.dump
+crash_reports/
+
+
+# ------------------------------------------------------------
+# Temporary files and directories
+# ------------------------------------------------------------
+tmp/
+temp/
+.tmp/
+.temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+
+# ------------------------------------------------------------
+# Local databases
+# ------------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+dump.rdb
+appendonly.aof
+appendonlydir/
+
+
+# ------------------------------------------------------------
+# Framework-specific artifacts
+# ------------------------------------------------------------
+
+# Django
+local_settings.py
+staticfiles/
+
+# Flask
+instance/
+.webassets-cache/
+
+# Scrapy
+.scrapy/
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.*
+celerybeat.pid
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+
+# ------------------------------------------------------------
+# Docker and local deployment overrides
+# ------------------------------------------------------------
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+
+# ------------------------------------------------------------
+# Infrastructure and cloud artifacts
+# ------------------------------------------------------------
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Serverless
+.serverless/
+
+# AWS SAM
+.aws-sam/
+
+# Vagrant
+.vagrant/
+
+
+# ------------------------------------------------------------
+# Build, benchmark and profiling artifacts
+# ------------------------------------------------------------
+artifacts/
+benchmark-results/
+benchmark-reports/
+profiling-results/
+*.lprof
+*.pstats
+*.lcov
+
+
+# ------------------------------------------------------------
+# Operating system files
+# ------------------------------------------------------------
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+DumpStack.log.tmp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.VolumeIcon.icns
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+
+# ------------------------------------------------------------
+# AI / ML generated artifacts
+# ------------------------------------------------------------
+checkpoints/
+lightning_logs/
+wandb/
+mlruns/
+mlartifacts/
+tensorboard_logs/
+training_runs/
+.cache/huggingface/
+huggingface_cache/
+
+*.ckpt
+*.safetensors
+*.pth
+*.pt
+*.onnx
+*.h5
+*.hdf5
+*.tflite
+*.joblib
+
+
+# ------------------------------------------------------------
+# Application-generated files
+# ------------------------------------------------------------
+uploads/
+attachments/
+gmail_attachments/
+output/
+outputs/
+exports/
+generated/
+
+
+# ------------------------------------------------------------
+# Deployment archives
+# ------------------------------------------------------------
+project-main.zip
+deployment.zip
+deployment.tar.gz
+
+
+# ------------------------------------------------------------
+# Local personal development files
+# ------------------------------------------------------------
+TODO.local.md
+NOTES.local.md
+scratch.py
+scratch/
